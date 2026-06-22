@@ -1,0 +1,10 @@
+[build]
+  command   = "pnpm run build"
+  publish   = "dist"
+
+# SPA fallback — every route (including /admin/**) serves index.html
+# React then reads window.location.pathname and renders the right app.
+[[redirects]]
+  from   = "/*"
+  to     = "/index.html"
+  status = 200
